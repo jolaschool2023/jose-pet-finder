@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#dcfce7"/>
+  <ellipse cx="290" cy="170" rx="50" ry="85" fill="#92400e" transform="rotate(-25 290 170)"/>
+  <ellipse cx="510" cy="170" rx="50" ry="85" fill="#92400e" transform="rotate(25 510 170)"/>
+  <circle cx="400" cy="260" r="125" fill="#b45309"/>
+  <ellipse cx="400" cy="310" rx="85" ry="65" fill="#fef3c7"/>
+  <ellipse cx="400" cy="355" rx="150" ry="110" fill="#d97706"/>
+  <ellipse cx="400" cy="370" rx="80" ry="60" fill="#fff7ed"/>
+  <circle cx="358" cy="250" r="15" fill="#1c1917"/>
+  <circle cx="442" cy="250" r="15" fill="#1c1917"/>
+  <ellipse cx="400" cy="293" rx="20" ry="15" fill="#1c1917"/>
+  <path d="M380 320 Q400 345 420 320 Q400 365 380 320Z" fill="#7c2d12"/>
+  <text x="400" y="540" font-family="system-ui, sans-serif" font-size="48" font-weight="700" text-anchor="middle" fill="#166534">Rocky</text>
+</svg>

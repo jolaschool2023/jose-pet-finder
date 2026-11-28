@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#fef3c7"/>
+  <circle cx="400" cy="250" r="120" fill="#d97706"/>
+  <ellipse cx="310" cy="165" rx="45" ry="80" fill="#92400e" transform="rotate(-25 310 165)"/>
+  <ellipse cx="490" cy="165" rx="45" ry="80" fill="#92400e" transform="rotate(25 490 165)"/>
+  <ellipse cx="400" cy="330" rx="150" ry="110" fill="#fbbf24"/>
+  <ellipse cx="400" cy="345" rx="70" ry="55" fill="#fff7ed"/>
+  <circle cx="360" cy="240" r="14" fill="#1c1917"/>
+  <circle cx="440" cy="240" r="14" fill="#1c1917"/>
+  <circle cx="400" cy="285" r="18" fill="#1c1917"/>
+  <text x="400" y="540" font-family="system-ui, sans-serif" font-size="48" font-weight="700" text-anchor="middle" fill="#92400e">Luna</text>
+</svg>

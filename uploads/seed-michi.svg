@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#f3e8ff"/>
+  <path d="M300 190 L320 90 L380 160Z" fill="#6b7280"/>
+  <path d="M500 190 L480 90 L420 160Z" fill="#6b7280"/>
+  <circle cx="400" cy="260" r="125" fill="#9ca3af"/>
+  <ellipse cx="400" cy="350" rx="145" ry="105" fill="#d1d5db"/>
+  <circle cx="352" cy="250" r="16" fill="#fbbf24"/>
+  <circle cx="448" cy="250" r="16" fill="#1c1917"/>
+  <path d="M385 295 L415 295 L400 310Z" fill="#f472b6"/>
+  <path d="M400 310 Q380 330 360 315 M400 310 Q420 330 440 315" stroke="#4b5563" stroke-width="6" fill="none"/>
+  <text x="400" y="540" font-family="system-ui, sans-serif" font-size="48" font-weight="700" text-anchor="middle" fill="#6b7280">Michi</text>
+</svg>

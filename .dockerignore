@@ -1,0 +1,12 @@
+node_modules
+**/node_modules
+**/dist
+**/.next
+**/.env
+**/.env.local
+.git
+*.log
+docker-data
+uploads/*
+!uploads/.gitkeep
+!uploads/seed-*.svg

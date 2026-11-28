@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#fce7f3"/>
+  <path d="M300 200 L315 80 L385 165Z" fill="#9ca3af"/>
+  <path d="M500 200 L485 80 L415 165Z" fill="#9ca3af"/>
+  <circle cx="400" cy="265" r="125" fill="#fef3c7"/>
+  <ellipse cx="400" cy="355" rx="145" ry="105" fill="#fde68a"/>
+  <circle cx="355" cy="255" r="16" fill="#0384a8"/>
+  <circle cx="445" cy="255" r="16" fill="#0384a8"/>
+  <path d="M385 300 L415 300 L400 315Z" fill="#f472b6"/>
+  <path d="M400 315 Q378 338 356 322 M400 315 Q422 338 444 322" stroke="#92400e" stroke-width="6" fill="none"/>
+  <path d="M335 355 Q400 405 465 355" stroke="#2563eb" stroke-width="16" fill="none"/>
+  <circle cx="400" cy="400" r="16" fill="#fbbf24"/>
+  <text x="400" y="540" font-family="system-ui, sans-serif" font-size="48" font-weight="700" text-anchor="middle" fill="#9d174d">Sasha</text>
+</svg>

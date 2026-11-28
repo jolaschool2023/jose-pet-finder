@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.next/
+build/
+coverage/
+.env
+.env.local
+.env.*.local
+docker-data/
+*.log
+.DS_Store
+prisma/*.db
+uploads/*
+!uploads/.gitkeep
+!uploads/seed-*.svg

@@ -1,0 +1,110 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 33% 98%;
+    --foreground: 222 28% 16%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 28% 16%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 28% 16%;
+    --primary: 24 92% 48%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 150 32% 94%;
+    --secondary-foreground: 163 46% 22%;
+    --muted: 40 16% 94%;
+    --muted-foreground: 220 10% 43%;
+    --accent: 38 92% 94%;
+    --accent-foreground: 24 70% 30%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 152 55% 34%;
+    --success-foreground: 0 0% 100%;
+    --border: 30 14% 88%;
+    --input: 30 14% 88%;
+    --ring: 24 92% 48%;
+    --radius: 0.85rem;
+  }
+
+  .dark {
+    --background: 222 26% 10%;
+    --foreground: 40 20% 96%;
+    --card: 222 22% 14%;
+    --card-foreground: 40 20% 96%;
+    --popover: 222 22% 14%;
+    --popover-foreground: 40 20% 96%;
+    --primary: 25 90% 56%;
+    --primary-foreground: 222 26% 10%;
+    --secondary: 160 24% 20%;
+    --secondary-foreground: 150 40% 92%;
+    --muted: 222 16% 20%;
+    --muted-foreground: 220 10% 68%;
+    --accent: 24 40% 24%;
+    --accent-foreground: 40 20% 96%;
+    --destructive: 0 70% 48%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 152 45% 45%;
+    --success-foreground: 0 0% 100%;
+    --border: 220 14% 26%;
+    --input: 220 14% 26%;
+    --ring: 25 90% 56%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue',
+      Arial, sans-serif;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-ring ring-offset-2 ring-offset-background;
+  }
+
+  ::selection {
+    @apply bg-primary/20;
+  }
+}
+
+@layer components {
+  .surface {
+    @apply rounded-2xl border bg-card shadow-card;
+  }
+
+  .page-section {
+    @apply py-12 md:py-16;
+  }
+
+  .leaflet-container {
+    @apply z-0 h-full w-full rounded-xl font-sans;
+  }
+
+  .leaflet-popup-content-wrapper {
+    @apply rounded-xl;
+  }
+
+  .petfinder-marker {
+    background: transparent !important;
+    border: 0 !important;
+  }
+
+  .petfinder-marker-dot {
+    display: block;
+    width: 22px;
+    height: 22px;
+    border-radius: 9999px;
+    background: hsl(var(--primary));
+    border: 3px solid white;
+    box-shadow: 0 3px 10px rgb(0 0 0 / 0.3);
+  }
+
+  .petfinder-marker-dot.is-selected {
+    background: hsl(var(--success));
+    transform: scale(1.18);
+  }
+}
